@@ -2,33 +2,33 @@
 
 ### Artificial Intelligence & Data Science | Aspiring Data Analyst
 
-\<table>
-\<tr>
-\<td width="68%" valign="middle">
+<table>
+<tr>
+<td width="68%" valign="middle">
 
 I'm a third-year B.Tech Artificial Intelligence and Data Science student at Mohamed Sathak A.J. College of Engineering, Chennai.
 
-I am interested in Data Analytics, Business Intelligence, Artificial Intelligence, and software development. I enjoy transforming data into meaningful insights and building practical solutions through hands-on projects.
+I'm interested in Data Analytics, Business Intelligence, Artificial Intelligence, and software development. I enjoy transforming data into meaningful insights and building practical solutions through hands-on projects.
 
-- Currently developing skills in Python, Excel, and SQL.
+- Developing skills in Python, Excel, and SQL.
 - Exploring business analytics and data-driven decision-making.
 - Gaining practical experience through internships and projects.
 - Interested in solving real-world problems through technology.
 
-\</td>
-\<td width="32%" align="center" valign="middle">
+</td>
+<td width="32%" align="center" valign="middle">
 
-\<img src="[https://gifdb.com/images/thumbnail/ghost-rider-is-giving-the-middle-finger-in-front-of-a-building-3iv1ze13qvkhzt5k.gif](https://gifdb.com/images/thumbnail/ghost-rider-is-giving-the-middle-finger-in-front-of-a-building-3iv1ze13qvkhzt5k.gif)" width="210" alt="Ghost Rider animated GIF"/>
+<img src="./assets/ghost-rider.gif" width="220" alt="Animated Ghost Rider pixel art"/>
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
 ---
 
 ## Education
 
-**Bachelor of Technology | Artificial Intelligence and Data Science**
+**Bachelor of Technology in Artificial Intelligence and Data Science**
 
 Mohamed Sathak A.J. College of Engineering, Chennai
 
@@ -43,7 +43,7 @@ Third Year
 *December 2026 – January 2027*
 
 - Working on assigned business analytics tasks and practical projects.
-- Applying analytical concepts to real-world business scenarios.
+- Applying analytical concepts to business scenarios.
 - Developing problem-solving and data interpretation skills.
 
 ### Data Analyst Intern | Cogniza
@@ -78,23 +78,27 @@ A data analytics project focused on understanding user browsing behaviour, sessi
 
 **Technologies:** Python, Data Analytics, Data Visualization
 
+[View Repository](YOUR_CLICKSTREAM_REPOSITORY_URL)
+
 ### Retail Sales Analysis
 
 A practical analytics project focused on exploring retail sales data, identifying trends, and extracting meaningful business insights.
 
 **Technologies:** Python, Excel, Data Analytics
 
+[View Repository](YOUR_RETAIL_PROJECT_REPOSITORY_URL)
+
 ---
 
 ## Technical Skills
 
-| Category          | Technologies                               |
-| ----------------- | ------------------------------------------ |
-| Programming       | Python                                     |
-| Data Analytics    | Microsoft Excel, Exploratory Data Analysis |
-| Database          | SQL (Learning)                             |
-| Development Tools | Git, GitHub, VS Code, Jupyter Notebook     |
-| Frameworks        | Streamlit                                  |
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Data Analytics | Microsoft Excel, Exploratory Data Analysis |
+| Database | SQL (Learning) |
+| Development Tools | Git, GitHub, VS Code, Jupyter Notebook |
+| Frameworks | Streamlit |
 
 ---
 
@@ -107,18 +111,36 @@ A practical analytics project focused on exploring retail sales data, identifyin
 
 ## GitHub Statistics
 
-\<p align="center">   \<a href="[https://github.com/chief018](https://github.com/chief018)">     \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=chief018&show_icons=true&hide_border=true&include_all_commits=true&theme=github_dark#gh-dark-mode-only](https://github-readme-stats.vercel.app/api?username=chief018\&show_icons=true\&hide_border=true\&include_all_commits=true\&theme=github_dark#gh-dark-mode-only)" />   \</a>   \<a href="[https://github.com/chief018](https://github.com/chief018)">     \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=chief018&show_icons=true&hide_border=true&include_all_commits=true&theme=default#gh-light-mode-only](https://github-readme-stats.vercel.app/api?username=chief018\&show_icons=true\&hide_border=true\&include_all_commits=true\&theme=default#gh-light-mode-only)" />   \</a> \</p>
-
-\<p align="center">   \<a href="[https://github.com/chief018](https://github.com/chief018)">     \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=chief018&layout=compact&hide_border=true&theme=github_dark#gh-dark-mode-only](https://github-readme-stats.vercel.app/api/top-langs/?username=chief018\&layout=compact\&hide_border=true\&theme=github_dark#gh-dark-mode-only)" />   \</a>   \<a href="[https://github.com/chief018](https://github.com/chief018)">     \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=chief018&layout=compact&hide_border=true&theme=default#gh-light-mode-only](https://github-readme-stats.vercel.app/api/top-langs/?username=chief018\&layout=compact\&hide_border=true\&theme=default#gh-light-mode-only)" />   \</a> \</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=chief018&show_icons=true&include_all_commits=true&hide_border=true&theme=github_dark"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=chief018&show_icons=true&include_all_commits=true&hide_border=true&theme=default"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=chief018&show_icons=true&include_all_commits=true&hide_border=true&theme=default" alt="GitHub Statistics"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=chief018&layout=compact&hide_border=true&theme=github_dark"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=chief018&layout=compact&hide_border=true&theme=default"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chief018&layout=compact&hide_border=true&theme=default" alt="Most Used Languages"/>
+  </picture>
+</p>
 
 ---
 
 ## Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/chief018](https://github.com/chief018)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/mohamed-saajidh-018m](https://www.linkedin.com/in/mohamed-saajidh-018m)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/chief018">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/mohamed-saajidh-018m">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
 
-\<p align="center">   \<i>Learning continuously. Building consistently. Growing through experience.\</i> \</p>
+<p align="center">
+  <i>Learning continuously. Building consistently. Growing through experience.</i>
+</p>
 
-\<p align="center">
-&#x20; Thank you for visiting my profile.
-\</p>
+<p align="center">
+  Thank you for visiting my profile.
+</p>
