@@ -48,6 +48,8 @@ Third Year
 
 ### Data Analyst Intern | Cogniza
 
+*November 2026 – January 2027*
+
 - Participating in structured data analytics training.
 - Working on practical analytical assignments and project-based learning.
 - Developing skills in data analysis and business insights.
